@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves slug/index.html directory routes natively.
+# No redirects are needed. Add legacy or cross-domain redirects below if they are ever required.
